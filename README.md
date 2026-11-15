@@ -1,11 +1,10 @@
 ## Hey, I'm Kasper 👋
 
-Head of Engineering @ [Scaleup Finance](https://scaleup.finance), building [Nume](https://nume.ai) - an AI-powered CFO designed for founders.
+Head of Engineering @ [FlightLogger](https://flightlogger.net).
 
 ### What I do
 - DevOps, cloud architecture, and full-stack development
 - Making developers' lives easier with CI/CD and monitoring
-- Building scalable FinTech solutions
 
 ### Tech Stack
 `TypeScript` `.NET` `Kubernetes` `Terraform` `Azure` `Docker`
